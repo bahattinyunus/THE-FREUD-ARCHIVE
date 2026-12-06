@@ -757,3 +757,7 @@ Bu depo, salt yüzeysel bir okuma alanı değil; insanın psikolojik süreçleri
 
 
 
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
